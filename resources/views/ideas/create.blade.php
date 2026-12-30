@@ -14,9 +14,7 @@
                         focus:outline-indigo-500 sm:text-sm/6">
             </textarea>
 
-            @error('description')
-                <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
-            @enderror
+            <x-forms.error name="description" />
         </div>
         
             <p class="mt-3 text-sm/6 text-gray-400">Have an idea you want to save for later?</p>

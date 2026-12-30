@@ -1,24 +1,36 @@
 
 
 ===============================================================
-12-26-28,2026 Controllers and Validation
+12-26-30,2026 Controllers and Validation
 -------------------------------------------
+5) extracting error messages into component;
+why this format? this coorespond to the validation hash/assoc array: description=>required
+
+@props([
+    'name' => 'required'
+])
+@error($name)
+    <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
+@enderror
 
 1) php artisan make:controller
 and we gave it manually Resource Idea
 IdeaController Class that has 7 actions correponding to the 7 routes
 
-2) we can inline Validation in the controller (Jeff preferes this way) or we can create a class
+2) we can inline Validation in the controller (Jeff preferes this way) 
+or we can create a class
     php artisan make:request 
-    StoreIdeaRequest
+    StoreIdeaRequest or IdeaRequest if the same for create and update
 
 3) we can display errors like that:
     a) long validation:
         @if ($errors->has('description'))
             <p class="text-xs text-red-500 mt-1">{{ $errors->first('description') }}</p>
         @endif
-    b) using @errors and $message;
+    b) using @errors and $message; :attribute
     c) or we can abstract errors into a separate component
+
+4) Create idea and Update idea may have different validations or the same, we rename to IdeaRequest and use as argument
     
 
 

@@ -18,6 +18,7 @@
                 {{ $idea->description }}
             </textarea>
 
+            <x-forms.error name="description" />
         </div>
 
 
