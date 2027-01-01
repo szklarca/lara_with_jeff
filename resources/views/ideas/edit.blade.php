@@ -25,13 +25,13 @@
       <div class="mt-6 flex items-center gap-x-6">
 
         <button type="submit"
-            class="border-2 bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-black shadow-[2px_2px_0_0] shadow-black hover:bg-yellow-400 focus:bg-yellow-200 focus:ring-2 focus:ring-yellow-300 focus:outline-hidden">
+            class="btn btn-primary">
             Update
         </button>
 
         <button type="submit"
             form="delete-idea-form"
-            class="border-2 bg-red-200 px-3 py-1.5 text-sm font-semibold text-black shadow-[2px_2px_0_0] shadow-black hover:bg-yellow-400 focus:bg-yellow-200 focus:ring-2 focus:ring-yellow-300 focus:outline-hidden">
+            class="btn btn-neutral">
             Delete
         </button>
       </div>
